@@ -6,6 +6,7 @@ Source0:	http://www.kernel.org/pub/software/scm/cogito/%{name}-%{version}.tar.bz
 License:	GPL
 Group:		Development/Other
 Url:		https://www.kernel.org/pub/software/scm/cogito/
+BuildRequires:	make
 BuildRequires:	openssl-devel
 BuildRequires:  curl-devel
 BuildRequires:  zlib-devel
